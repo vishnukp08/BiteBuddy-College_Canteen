@@ -21,7 +21,7 @@ BiteBuddy streamlines campus dining by replacing manual queues with a clean web 
 
 ## UI Preview
 
-![BiteBuddy Home Screen](bite-buddy.png)
+![BiteBuddy Home Screen](BiteBuddy-Miniproject-main/bite-buddy.png)
 
 ## Technologies Used
 
